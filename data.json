@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T04:44:25.523224+00:00",
+  "generated_at": "2026-12-24T15:22:52.273151+00:00",
   "sources": {
     "ketto": 0,
     "milaap": 7,
@@ -27,14 +27,14 @@
       "patient_name": null,
       "condition": null,
       "image_url": "https://cimages.milaap.org/milaap/image/upload/c_fill,h_198,w_264/v1788205332/production/images/campaign/1051576/rn_image_picker_lib_temp_a4521dd9-ae5b-4bab-aed1-2de11e07ebde_vho44n_1788205343.webp",
-      "amount_raised_inr": 94547.0,
+      "amount_raised_inr": 95100.0,
       "amount_goal_inr": 12000000.0,
       "deadline_iso": "2026-12-31",
       "days_left": 7,
       "campaign_url": "https://milaap.org/fundraisers/support-anjana-sharma-2",
       "verified": true,
       "messages": {},
-      "scraped_at_iso": "2026-12-24T04:44:20.913216+00:00"
+      "scraped_at_iso": "2026-12-24T15:22:47.823083+00:00"
     },
     {
       "id": "milaap-1084769",
@@ -44,14 +44,14 @@
       "patient_name": null,
       "condition": null,
       "image_url": "https://cimages.milaap.org/milaap/image/upload/c_fill,e_blur_region:1500,h_0.26,w_0.14,x_0.39,y_0.56/c_fill,h_198,w_264/v1797510857/production/images/campaign/1084769/WhatsApp_Image_2026-12-17_at_5.16.43_PM_x0rxhh_1797510859.webp",
-      "amount_raised_inr": 7579.0,
+      "amount_raised_inr": 7672.0,
       "amount_goal_inr": 2500000.0,
       "deadline_iso": "2027-01-16",
       "days_left": 23,
       "campaign_url": "https://milaap.org/fundraisers/support-child-of-seetharam-1",
       "verified": true,
       "messages": {},
-      "scraped_at_iso": "2026-12-24T04:44:20.913081+00:00"
+      "scraped_at_iso": "2026-12-24T15:22:47.822979+00:00"
     },
     {
       "id": "milaap-1085463",
@@ -61,14 +61,31 @@
       "patient_name": null,
       "condition": null,
       "image_url": "https://cimages.milaap.org/milaap/image/upload/e_blur_faces:1100/c_fill,h_198,w_264/v1797696246/production/images/campaign/1085463/WhatsApp_Image_2026-12-19_at_18.20.44_3_tzzv8m_1797696247.webp",
-      "amount_raised_inr": 2620.0,
+      "amount_raised_inr": 2660.0,
       "amount_goal_inr": 1817850.0,
       "deadline_iso": "2027-01-18",
       "days_left": 25,
       "campaign_url": "https://milaap.org/fundraisers/support-child-of-rahul-sharma-2",
       "verified": true,
       "messages": {},
-      "scraped_at_iso": "2026-12-24T04:44:20.913358+00:00"
+      "scraped_at_iso": "2026-12-24T15:22:47.823162+00:00"
+    },
+    {
+      "id": "milaap-1085590",
+      "source": "milaap",
+      "title": "Help Vikramjit Singh survive with an urgent liver transplant",
+      "description": "I am raising funds for my brother-in-law, Vikramjit Singh, who is 41 years old and is currently battling a critical live...",
+      "patient_name": null,
+      "condition": null,
+      "image_url": "https://cimages.milaap.org/milaap/image/upload/c_fill,h_198,w_264/v1797752043/production/images/campaign/1085590/temp_file_20261220_130401_pmfumn_1797752044.webp",
+      "amount_raised_inr": 2580.0,
+      "amount_goal_inr": 3500000.0,
+      "deadline_iso": "2027-01-19",
+      "days_left": 26,
+      "campaign_url": "https://milaap.org/fundraisers/support-vikramjit-singh-1",
+      "verified": true,
+      "messages": {},
+      "scraped_at_iso": "2026-12-24T15:22:47.823184+00:00"
     },
     {
       "id": "givedo-67dbbf7b",
@@ -78,14 +95,14 @@
       "patient_name": null,
       "condition": null,
       "image_url": "https://cfstatic.give.do/58d1e335-c879-44dd-b34c-88623294819d.webp",
-      "amount_raised_inr": 202016829.32,
+      "amount_raised_inr": 202062693.51,
       "amount_goal_inr": 500000000.0,
       "deadline_iso": "2027-01-20",
       "days_left": 27,
       "campaign_url": "https://give.do/fundraisers/help-abandoned-elderly-with-shelter-and-care",
       "verified": true,
       "messages": {},
-      "scraped_at_iso": "2026-12-24T04:44:23.653025+00:00"
+      "scraped_at_iso": "2026-12-24T15:22:50.535609+00:00"
     },
     {
       "id": "milaap-1085889",
@@ -95,14 +112,14 @@
       "patient_name": null,
       "condition": null,
       "image_url": "https://cimages.milaap.org/milaap/image/upload/c_fill,h_198,w_264/v1797874147/production/images/campaign/1085889/medical_1553587798_1797838104.webp",
-      "amount_raised_inr": 3330.0,
+      "amount_raised_inr": 3360.0,
       "amount_goal_inr": 3500000.0,
       "deadline_iso": "2027-01-20",
       "days_left": 27,
       "campaign_url": "https://milaap.org/fundraisers/support-y-alivelamma",
       "verified": true,
       "messages": {},
-      "scraped_at_iso": "2026-12-24T04:44:20.913288+00:00"
+      "scraped_at_iso": "2026-12-24T15:22:47.823134+00:00"
     },
     {
       "id": "milaap-1086242",
@@ -112,14 +129,14 @@
       "patient_name": null,
       "condition": null,
       "image_url": "https://cimages.milaap.org/milaap/image/upload/c_fill,h_198,w_264/v1797933327/production/images/campaign/1086242/medical_1553587798_1797933319.webp",
-      "amount_raised_inr": 4932.0,
+      "amount_raised_inr": 6690.0,
       "amount_goal_inr": 4000000.0,
       "deadline_iso": "2027-01-21",
       "days_left": 28,
       "campaign_url": "https://milaap.org/fundraisers/support-child-of-sushmitha-s",
       "verified": true,
       "messages": {},
-      "scraped_at_iso": "2026-12-24T04:44:20.913257+00:00"
+      "scraped_at_iso": "2026-12-24T15:22:47.823050+00:00"
     },
     {
       "id": "milaap-1086154",
@@ -129,14 +146,14 @@
       "patient_name": null,
       "condition": null,
       "image_url": "https://cimages.milaap.org/milaap/image/upload/c_fill,h_198,w_264/v1797915839/production/images/campaign/1086154/medical_1553587798_1797915831.webp",
-      "amount_raised_inr": 3092.0,
+      "amount_raised_inr": 3483.0,
       "amount_goal_inr": 1000000.0,
       "deadline_iso": "2027-01-21",
       "days_left": 28,
       "campaign_url": "https://milaap.org/fundraisers/support-roshankumar-ved-prakash-sharma",
       "verified": true,
       "messages": {},
-      "scraped_at_iso": "2026-12-24T04:44:20.913314+00:00"
+      "scraped_at_iso": "2026-12-24T15:22:47.823109+00:00"
     },
     {
       "id": "givedo-68396073",
@@ -146,31 +163,14 @@
       "patient_name": null,
       "condition": null,
       "image_url": "https://cfstatic.give.do/a2e3adb9-4809-4ac8-a0bc-6c1c25edeff9.webp",
-      "amount_raised_inr": 111082633.79,
+      "amount_raised_inr": 111135327.35,
       "amount_goal_inr": 100000000.0,
       "deadline_iso": "2027-02-28",
       "days_left": 66,
       "campaign_url": "https://give.do/fundraisers/help-disabled-children-with-shelter-and-care",
       "verified": true,
       "messages": {},
-      "scraped_at_iso": "2026-12-24T04:44:23.652975+00:00"
-    },
-    {
-      "id": "milaap-1083500",
-      "source": "milaap",
-      "title": "Fundraiser for 5 year old child of Shrikant, fighting Beta-Thalassemia",
-      "description": "I am raising funds for a child who has shown more courage in her five years than most of us will ever need in a lifetime...",
-      "patient_name": null,
-      "condition": null,
-      "image_url": "https://cimages.milaap.org/milaap/image/upload/e_blur_faces:1100/c_fill,h_198,w_264/v1553587799/production/images/category/10/medical_1553587798.jpg",
-      "amount_raised_inr": 3254.0,
-      "amount_goal_inr": 1500000.0,
-      "deadline_iso": "2027-03-31",
-      "days_left": 97,
-      "campaign_url": "https://milaap.org/fundraisers/support-child-of-shrikant-kamble",
-      "verified": true,
-      "messages": {},
-      "scraped_at_iso": "2026-12-24T04:44:20.913382+00:00"
+      "scraped_at_iso": "2026-12-24T15:22:50.535586+00:00"
     },
     {
       "id": "givedo-68b5a344",
@@ -187,7 +187,7 @@
       "campaign_url": "https://give.do/fundraisers/feed-the-hungry-and-restore-hope",
       "verified": true,
       "messages": {},
-      "scraped_at_iso": "2026-12-24T04:44:23.653126+00:00"
+      "scraped_at_iso": "2026-12-24T15:22:50.535651+00:00"
     },
     {
       "id": "givedo-6b1f9bb3",
@@ -197,14 +197,14 @@
       "patient_name": null,
       "condition": null,
       "image_url": "https://give-do-compressed-video.s3.ap-southeast-1.amazonaws.com/78e569c7-a222-438d-88a0-e43dda23cf7f.webp",
-      "amount_raised_inr": 530623.0,
+      "amount_raised_inr": 558679.0,
       "amount_goal_inr": 20000000.0,
       "deadline_iso": "2030-11-01",
       "days_left": 1408,
       "campaign_url": "https://give.do/fundraisers/this-winter-help-protect-abandoned-elderly",
       "verified": true,
       "messages": {},
-      "scraped_at_iso": "2026-12-24T04:44:23.653056+00:00"
+      "scraped_at_iso": "2026-12-24T15:22:50.535625+00:00"
     },
     {
       "id": "givedo-688c4cc5",
@@ -214,14 +214,14 @@
       "patient_name": null,
       "condition": null,
       "image_url": "https://cfstatic.give.do/4bc9b10a-7428-494e-9c42-70d43fb3395d.webp",
-      "amount_raised_inr": 10437569.0,
+      "amount_raised_inr": 10438569.0,
       "amount_goal_inr": 41000000.0,
       "deadline_iso": "2030-12-31",
       "days_left": 1468,
       "campaign_url": "https://give.do/fundraisers/help-save-young-girls-from-trafficking",
       "verified": true,
       "messages": {},
-      "scraped_at_iso": "2026-12-24T04:44:23.653088+00:00"
+      "scraped_at_iso": "2026-12-24T15:22:50.535638+00:00"
     },
     {
       "id": "givedo-6a324f52",
@@ -238,7 +238,7 @@
       "campaign_url": "https://give.do/fundraisers/save-orphaned-and-abandoned-children",
       "verified": true,
       "messages": {},
-      "scraped_at_iso": "2026-12-24T04:44:23.653139+00:00"
+      "scraped_at_iso": "2026-12-24T15:22:50.535657+00:00"
     }
   ]
 }
