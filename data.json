@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-29T02:45:25.813567+00:00",
+  "generated_at": "2026-12-29T11:58:44.593451+00:00",
   "sources": {
-    "ketto": 0,
+    "ketto": 9,
     "milaap": 9,
     "givedo": 6
   },
@@ -17,8 +17,42 @@
     "pa",
     "ml"
   ],
-  "total": 14,
+  "total": 23,
   "campaigns": [
+    {
+      "id": "ketto-2-3083639",
+      "source": "ketto",
+      "title": "Stand With Baldev in His Fight Against Bladder Cancer",
+      "description": "Stand With Baldev in His Fight Against Bladder Cancer",
+      "patient_name": "Baldev Dube",
+      "condition": "Bladder cancer/ bladder carcinoma",
+      "image_url": "https://d1vdjc70h9nzd9.cloudfront.net/media/campaign/1191000/1191129/image/6af954fe74d65.jpg",
+      "amount_raised_inr": 113190.8,
+      "amount_goal_inr": 410000.0,
+      "deadline_iso": "2026-12-30",
+      "days_left": 1,
+      "campaign_url": "https://www.ketto.org/fundraiser/my-father-is-fighting-for-his-life-and-we-need-your-support-to-save-him-1191129",
+      "verified": true,
+      "messages": {},
+      "scraped_at_iso": "2026-12-29T11:58:37.210402+00:00"
+    },
+    {
+      "id": "ketto-4-9038290",
+      "source": "ketto",
+      "title": "Stand With Ravindra Prasad in His Battle Against ALS",
+      "description": "Stand With Ravindra Prasad in His Battle Against ALS",
+      "patient_name": "Ravindra Prasad",
+      "condition": "Amyotrophic lateral sclerosis (als) / Lou Gehrig's disease",
+      "image_url": "https://d1vdjc70h9nzd9.cloudfront.net/media/campaign/1184000/1184010/image/6acfbde90e5c1.jpg",
+      "amount_raised_inr": 834432.46,
+      "amount_goal_inr": 1000000.0,
+      "deadline_iso": "2026-12-30",
+      "days_left": 1,
+      "campaign_url": "https://www.ketto.org/fundraiser/my-father-is-suffering-from-amyotrophic-lateral-sclerosis-als-lou-gehrigs-disease-we-need-your-help-to-provide-for-his-treatment-1184010",
+      "verified": true,
+      "messages": {},
+      "scraped_at_iso": "2026-12-29T11:58:37.210435+00:00"
+    },
     {
       "id": "milaap-1051576",
       "source": "milaap",
@@ -27,14 +61,14 @@
       "patient_name": null,
       "condition": null,
       "image_url": "https://cimages.milaap.org/milaap/image/upload/c_fill,h_198,w_264/v1788205332/production/images/campaign/1051576/rn_image_picker_lib_temp_a4521dd9-ae5b-4bab-aed1-2de11e07ebde_vho44n_1788205343.webp",
-      "amount_raised_inr": 105209.0,
+      "amount_raised_inr": 105352.0,
       "amount_goal_inr": 12000000.0,
       "deadline_iso": "2026-12-31",
       "days_left": 2,
       "campaign_url": "https://milaap.org/fundraisers/support-anjana-sharma-2",
       "verified": true,
       "messages": {},
-      "scraped_at_iso": "2026-12-29T02:45:21.970249+00:00"
+      "scraped_at_iso": "2026-12-29T11:58:39.633177+00:00"
     },
     {
       "id": "milaap-1060179",
@@ -44,14 +78,31 @@
       "patient_name": null,
       "condition": null,
       "image_url": "https://cimages.milaap.org/milaap/image/upload/c_fill,h_198,w_264/v1790513229/production/images/campaign/1060179/medical_1553587798_1790513218.webp",
-      "amount_raised_inr": 18391.0,
+      "amount_raised_inr": 18442.0,
       "amount_goal_inr": 3900000.0,
       "deadline_iso": "2026-12-31",
       "days_left": 2,
       "campaign_url": "https://milaap.org/fundraisers/support-child-of-dipankar-sarkar-1",
       "verified": true,
       "messages": {},
-      "scraped_at_iso": "2026-12-29T02:45:21.970638+00:00"
+      "scraped_at_iso": "2026-12-29T11:58:39.633297+00:00"
+    },
+    {
+      "id": "ketto-7-1191260",
+      "source": "ketto",
+      "title": "Help Ramnarayan Yadav Get the Bone Marrow Transplant That Can Save His Life",
+      "description": "Help Ramnarayan Yadav Get the Bone Marrow Transplant That Can Save His Life",
+      "patient_name": "Ramnarayan Yadav",
+      "condition": "Medical condition not in the list",
+      "image_url": "https://d1vdjc70h9nzd9.cloudfront.net/media/campaigns/1182000/1182617/image/vWdADuMmsRUrQio0AK9j6n30ZK0Zb8seE2M1QvBE.jpg",
+      "amount_raised_inr": 125969.63,
+      "amount_goal_inr": 3500000.0,
+      "deadline_iso": "2026-12-31",
+      "days_left": 2,
+      "campaign_url": "https://www.ketto.org/fundraiser/my-father-is-fighting-for-his-life-and-we-need-your-support-to-save-him-1182617",
+      "verified": true,
+      "messages": {},
+      "scraped_at_iso": "2026-12-29T11:58:37.210487+00:00"
     },
     {
       "id": "milaap-1085030",
@@ -61,14 +112,14 @@
       "patient_name": null,
       "condition": null,
       "image_url": "https://cimages.milaap.org/milaap/image/upload/c_fill,h_198,w_264/v1797586741/production/images/campaign/1085030/WhatsApp_Image_2026-12-18_at_11.34.34_AM_ccjqoh_1797586752.webp",
-      "amount_raised_inr": 25512.0,
+      "amount_raised_inr": 26055.0,
       "amount_goal_inr": 3000000.0,
       "deadline_iso": "2027-01-17",
       "days_left": 19,
       "campaign_url": "https://milaap.org/fundraisers/support-pradeep-musunuru",
       "verified": true,
       "messages": {},
-      "scraped_at_iso": "2026-12-29T02:45:21.970155+00:00"
+      "scraped_at_iso": "2026-12-29T11:58:39.633141+00:00"
     },
     {
       "id": "givedo-67dbbf7b",
@@ -78,14 +129,14 @@
       "patient_name": null,
       "condition": null,
       "image_url": "https://cfstatic.give.do/58d1e335-c879-44dd-b34c-88623294819d.webp",
-      "amount_raised_inr": 202572493.41,
+      "amount_raised_inr": 202612809.05,
       "amount_goal_inr": 500000000.0,
       "deadline_iso": "2027-01-20",
       "days_left": 22,
       "campaign_url": "https://give.do/fundraisers/help-abandoned-elderly-with-shelter-and-care",
       "verified": true,
       "messages": {},
-      "scraped_at_iso": "2026-12-29T02:45:24.541311+00:00"
+      "scraped_at_iso": "2026-12-29T11:58:42.245755+00:00"
     },
     {
       "id": "milaap-1086242",
@@ -95,14 +146,14 @@
       "patient_name": null,
       "condition": null,
       "image_url": "https://cimages.milaap.org/milaap/image/upload/c_fill,h_198,w_264/v1797933327/production/images/campaign/1086242/medical_1553587798_1797933319.webp",
-      "amount_raised_inr": 10735.0,
+      "amount_raised_inr": 10841.0,
       "amount_goal_inr": 4000000.0,
       "deadline_iso": "2027-01-21",
       "days_left": 23,
       "campaign_url": "https://milaap.org/fundraisers/support-child-of-sushmitha-s",
       "verified": true,
       "messages": {},
-      "scraped_at_iso": "2026-12-29T02:45:21.970384+00:00"
+      "scraped_at_iso": "2026-12-29T11:58:39.633205+00:00"
     },
     {
       "id": "milaap-1086154",
@@ -112,14 +163,14 @@
       "patient_name": null,
       "condition": null,
       "image_url": "https://cimages.milaap.org/milaap/image/upload/c_fill,h_198,w_264/v1797915839/production/images/campaign/1086154/medical_1553587798_1797915831.webp",
-      "amount_raised_inr": 4476.0,
+      "amount_raised_inr": 4495.0,
       "amount_goal_inr": 1000000.0,
       "deadline_iso": "2027-01-21",
       "days_left": 23,
       "campaign_url": "https://milaap.org/fundraisers/support-roshankumar-ved-prakash-sharma",
       "verified": true,
       "messages": {},
-      "scraped_at_iso": "2026-12-29T02:45:21.970528+00:00"
+      "scraped_at_iso": "2026-12-29T11:58:39.633267+00:00"
     },
     {
       "id": "milaap-1086647",
@@ -129,14 +180,31 @@
       "patient_name": null,
       "condition": null,
       "image_url": "https://cimages.milaap.org/milaap/image/upload/e_blur_faces:1100/c_fill,h_198,w_264/v1798046377/production/images/campaign/1086647/WhatsApp_Image_2026-12-16_at_9.42.07_AM_oat4jb_1798046378.webp",
-      "amount_raised_inr": 7016.0,
+      "amount_raised_inr": 7140.0,
       "amount_goal_inr": 8500000.0,
       "deadline_iso": "2027-01-22",
       "days_left": 24,
       "campaign_url": "https://milaap.org/fundraisers/support-child-of-padmaja-kasireddi",
       "verified": true,
       "messages": {},
-      "scraped_at_iso": "2026-12-29T02:45:21.970437+00:00"
+      "scraped_at_iso": "2026-12-29T11:58:39.633224+00:00"
+    },
+    {
+      "id": "ketto-5-9324945",
+      "source": "ketto",
+      "title": "Help Little Aaditya Beat Leukemia and Come Home",
+      "description": "Help Little Aaditya Beat Leukemia and Come Home",
+      "patient_name": "Aditya Prakash",
+      "condition": "Acute lymphoblastic leukemia (all)",
+      "image_url": "https://d1vdjc70h9nzd9.cloudfront.net/media/campaign/1186000/1186100/image/blurred/6adc25f55beb0.jpg",
+      "amount_raised_inr": 408065.76,
+      "amount_goal_inr": 3300000.0,
+      "deadline_iso": "2027-01-22",
+      "days_left": 24,
+      "campaign_url": "https://www.ketto.org/fundraiser/my-son-is-fighting-for-his-life-and-we-need-your-support-to-save-him-1186100",
+      "verified": true,
+      "messages": {},
+      "scraped_at_iso": "2026-12-29T11:58:37.210455+00:00"
     },
     {
       "id": "milaap-1086711",
@@ -146,14 +214,14 @@
       "patient_name": null,
       "condition": null,
       "image_url": "https://cimages.milaap.org/milaap/image/upload/c_fill,h_198,w_264/v1798079093/production/images/campaign/1086711/medical_1553587798_1798079086.webp",
-      "amount_raised_inr": 4012.0,
+      "amount_raised_inr": 4014.0,
       "amount_goal_inr": 2100000.0,
       "deadline_iso": "2027-01-23",
       "days_left": 25,
       "campaign_url": "https://milaap.org/fundraisers/support-sanjeet-kumar-25",
       "verified": true,
       "messages": {},
-      "scraped_at_iso": "2026-12-29T02:45:21.970566+00:00"
+      "scraped_at_iso": "2026-12-29T11:58:39.633283+00:00"
     },
     {
       "id": "milaap-1086722",
@@ -163,14 +231,99 @@
       "patient_name": null,
       "condition": null,
       "image_url": "https://cimages.milaap.org/milaap/image/upload/c_fill,h_198,w_264/v1798084553/production/images/campaign/1086722/temp_file_20261224_092531_n8kmqw_1798084554.webp",
-      "amount_raised_inr": 3922.0,
+      "amount_raised_inr": 4107.0,
       "amount_goal_inr": 1000000.0,
       "deadline_iso": "2027-01-23",
       "days_left": 25,
       "campaign_url": "https://milaap.org/fundraisers/support-prakash-r-1",
       "verified": true,
       "messages": {},
-      "scraped_at_iso": "2026-12-29T02:45:21.970605+00:00"
+      "scraped_at_iso": "2026-12-29T11:58:39.633253+00:00"
+    },
+    {
+      "id": "ketto-3-5974235",
+      "source": "ketto",
+      "title": "Remembering Mahender: Support His Young Wife and Son After His Sudden Passing",
+      "description": "Remembering Mahender: Support His Young Wife and Son After His Sudden Passing",
+      "patient_name": "Reddygari Sony Reddy",
+      "condition": null,
+      "image_url": "https://d1vdjc70h9nzd9.cloudfront.net/media/campaign/1189000/1189919/image/6af20f1b1b132.jpg",
+      "amount_raised_inr": 156854.96,
+      "amount_goal_inr": 1000000.0,
+      "deadline_iso": "2027-01-24",
+      "days_left": 26,
+      "campaign_url": "https://www.ketto.org/fundraiser/support-a-5-year-old-who-lost-his-father-suddenly",
+      "verified": true,
+      "messages": {},
+      "scraped_at_iso": "2026-12-29T11:58:37.210419+00:00"
+    },
+    {
+      "id": "ketto-8-3645816",
+      "source": "ketto",
+      "title": "Support Hinaben Parmar's Fight to Breathe Again: Lung Transplant for ILD",
+      "description": "Support Hinaben Parmar's Fight to Breathe Again: Lung Transplant for ILD",
+      "patient_name": "Parmar Hinaben Nalinbhai",
+      "condition": "Interstitial lung disease (ILD)",
+      "image_url": "https://d1vdjc70h9nzd9.cloudfront.net/media/campaign/1181000/1181684/image/6ac5f83919eba.jpg",
+      "amount_raised_inr": 207923.6,
+      "amount_goal_inr": 3499999.0,
+      "deadline_iso": "2027-01-28",
+      "days_left": 30,
+      "campaign_url": "https://www.ketto.org/fundraiser/my-mother-is-suffering-from-interstitial-lung-disease-ild-we-need-your-help-to-provide-for-her-treatment-1181684",
+      "verified": true,
+      "messages": {},
+      "scraped_at_iso": "2026-12-29T11:58:37.210503+00:00"
+    },
+    {
+      "id": "ketto-0-8932538",
+      "source": "ketto",
+      "title": "Support Little Hadiya Through Her Long Fight Against Cancer",
+      "description": "Support Little Hadiya Through Her Long Fight Against Cancer",
+      "patient_name": "Hadiya Anjum Qadree",
+      "condition": "Medical condition not in the list",
+      "image_url": "https://d1vdjc70h9nzd9.cloudfront.net/media/campaign/1186000/1186618/image/blurred/6ae4351fe2c3d.jpg",
+      "amount_raised_inr": 3075565.25,
+      "amount_goal_inr": 9000000.0,
+      "deadline_iso": "2027-01-29",
+      "days_left": 31,
+      "campaign_url": "https://www.ketto.org/fundraiser/my-daughter-is-fighting-for-her-life-and-we-need-your-support-to-save-her-1186618",
+      "verified": true,
+      "messages": {},
+      "scraped_at_iso": "2026-12-29T11:58:37.210330+00:00"
+    },
+    {
+      "id": "ketto-6-4424333",
+      "source": "ketto",
+      "title": "Support Renu Pandey’s Lifesaving Kidney Transplant and a Healthier Tomorrow",
+      "description": "Support Renu Pandey’s Lifesaving Kidney Transplant and a Healthier Tomorrow",
+      "patient_name": "Renu Pandey",
+      "condition": "Kidney (renal) Failure",
+      "image_url": "https://d1vdjc70h9nzd9.cloudfront.net/media/campaign/1184000/1184448/image/6ad1fef5aa1be.jpg",
+      "amount_raised_inr": 375237.98,
+      "amount_goal_inr": 1489000.0,
+      "deadline_iso": "2027-01-30",
+      "days_left": 32,
+      "campaign_url": "https://www.ketto.org/fundraiser/Renu-KidneyTransplant",
+      "verified": true,
+      "messages": {},
+      "scraped_at_iso": "2026-12-29T11:58:37.210470+00:00"
+    },
+    {
+      "id": "ketto-1-2416615",
+      "source": "ketto",
+      "title": "Support Marina's Journey Towards Recovery and Mobility",
+      "description": "Support Marina's Journey Towards Recovery and Mobility",
+      "patient_name": "Marina Andrade",
+      "condition": "Medical condition not in the list",
+      "image_url": "https://d1vdjc70h9nzd9.cloudfront.net/media/campaign/1198000/1198468/image/6b07e51cb0647.jpg",
+      "amount_raised_inr": 267842.88,
+      "amount_goal_inr": 700000.0,
+      "deadline_iso": "2027-01-31",
+      "days_left": 33,
+      "campaign_url": "https://www.ketto.org/fundraiser/my-wife-is-fighting-for-her-life-and-we-need-your-support-to-save-her-1198468",
+      "verified": true,
+      "messages": {},
+      "scraped_at_iso": "2026-12-29T11:58:37.210382+00:00"
     },
     {
       "id": "givedo-68396073",
@@ -180,14 +333,14 @@
       "patient_name": null,
       "condition": null,
       "image_url": "https://cfstatic.give.do/a2e3adb9-4809-4ac8-a0bc-6c1c25edeff9.webp",
-      "amount_raised_inr": 111525090.31,
+      "amount_raised_inr": 111536590.31,
       "amount_goal_inr": 100000000.0,
       "deadline_iso": "2027-02-28",
       "days_left": 61,
       "campaign_url": "https://give.do/fundraisers/help-disabled-children-with-shelter-and-care",
       "verified": true,
       "messages": {},
-      "scraped_at_iso": "2026-12-29T02:45:24.541267+00:00"
+      "scraped_at_iso": "2026-12-29T11:58:42.245725+00:00"
     },
     {
       "id": "givedo-68b5a344",
@@ -197,14 +350,14 @@
       "patient_name": null,
       "condition": null,
       "image_url": "https://cfstatic.give.do/b81bea6f-24d2-42fc-aa7d-2a464c910737.webp",
-      "amount_raised_inr": 3758851.0,
+      "amount_raised_inr": 3759851.0,
       "amount_goal_inr": 20000000.0,
       "deadline_iso": "2027-12-31",
       "days_left": 367,
       "campaign_url": "https://give.do/fundraisers/feed-the-hungry-and-restore-hope",
       "verified": true,
       "messages": {},
-      "scraped_at_iso": "2026-12-29T02:45:24.541438+00:00"
+      "scraped_at_iso": "2026-12-29T11:58:42.245816+00:00"
     },
     {
       "id": "givedo-6b2b874d",
@@ -214,14 +367,14 @@
       "patient_name": null,
       "condition": null,
       "image_url": "https://cfstatic.give.do/ea79b9d5-a032-4d54-9949-850a981546ea.webp",
-      "amount_raised_inr": 96720.0,
+      "amount_raised_inr": 98129.0,
       "amount_goal_inr": 4000000.0,
       "deadline_iso": "2030-10-01",
       "days_left": 1372,
       "campaign_url": "https://give.do/fundraisers/bring-joy-to-children-this-christmas-and-new-year",
       "verified": true,
       "messages": {},
-      "scraped_at_iso": "2026-12-29T02:45:24.541408+00:00"
+      "scraped_at_iso": "2026-12-29T11:58:42.245800+00:00"
     },
     {
       "id": "givedo-6b1f9bb3",
@@ -231,14 +384,14 @@
       "patient_name": null,
       "condition": null,
       "image_url": "https://give-do-compressed-video.s3.ap-southeast-1.amazonaws.com/78e569c7-a222-438d-88a0-e43dda23cf7f.webp",
-      "amount_raised_inr": 654188.0,
+      "amount_raised_inr": 655188.0,
       "amount_goal_inr": 20000000.0,
       "deadline_iso": "2030-11-01",
       "days_left": 1403,
       "campaign_url": "https://give.do/fundraisers/this-winter-help-protect-abandoned-elderly",
       "verified": true,
       "messages": {},
-      "scraped_at_iso": "2026-12-29T02:45:24.541362+00:00"
+      "scraped_at_iso": "2026-12-29T11:58:42.245775+00:00"
     },
     {
       "id": "givedo-688c4cc5",
@@ -248,14 +401,14 @@
       "patient_name": null,
       "condition": null,
       "image_url": "https://cfstatic.give.do/4bc9b10a-7428-494e-9c42-70d43fb3395d.webp",
-      "amount_raised_inr": 10462574.0,
+      "amount_raised_inr": 10466074.0,
       "amount_goal_inr": 41000000.0,
       "deadline_iso": "2030-12-31",
       "days_left": 1463,
       "campaign_url": "https://give.do/fundraisers/help-save-young-girls-from-trafficking",
       "verified": true,
       "messages": {},
-      "scraped_at_iso": "2026-12-29T02:45:24.541393+00:00"
+      "scraped_at_iso": "2026-12-29T11:58:42.245792+00:00"
     }
   ]
 }
