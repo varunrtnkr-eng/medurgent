@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T18:30:37.485989+00:00",
+  "generated_at": "2026-12-29T02:45:25.813567+00:00",
   "sources": {
     "ketto": 0,
     "milaap": 9,
@@ -27,14 +27,14 @@
       "patient_name": null,
       "condition": null,
       "image_url": "https://cimages.milaap.org/milaap/image/upload/c_fill,h_198,w_264/v1788205332/production/images/campaign/1051576/rn_image_picker_lib_temp_a4521dd9-ae5b-4bab-aed1-2de11e07ebde_vho44n_1788205343.webp",
-      "amount_raised_inr": 105132.0,
+      "amount_raised_inr": 105209.0,
       "amount_goal_inr": 12000000.0,
       "deadline_iso": "2026-12-31",
-      "days_left": 3,
+      "days_left": 2,
       "campaign_url": "https://milaap.org/fundraisers/support-anjana-sharma-2",
       "verified": true,
       "messages": {},
-      "scraped_at_iso": "2026-12-28T18:30:32.568832+00:00"
+      "scraped_at_iso": "2026-12-29T02:45:21.970249+00:00"
     },
     {
       "id": "milaap-1060179",
@@ -44,14 +44,14 @@
       "patient_name": null,
       "condition": null,
       "image_url": "https://cimages.milaap.org/milaap/image/upload/c_fill,h_198,w_264/v1790513229/production/images/campaign/1060179/medical_1553587798_1790513218.webp",
-      "amount_raised_inr": 18367.0,
+      "amount_raised_inr": 18391.0,
       "amount_goal_inr": 3900000.0,
       "deadline_iso": "2026-12-31",
-      "days_left": 3,
+      "days_left": 2,
       "campaign_url": "https://milaap.org/fundraisers/support-child-of-dipankar-sarkar-1",
       "verified": true,
       "messages": {},
-      "scraped_at_iso": "2026-12-28T18:30:32.569014+00:00"
+      "scraped_at_iso": "2026-12-29T02:45:21.970638+00:00"
     },
     {
       "id": "milaap-1085030",
@@ -61,14 +61,14 @@
       "patient_name": null,
       "condition": null,
       "image_url": "https://cimages.milaap.org/milaap/image/upload/c_fill,h_198,w_264/v1797586741/production/images/campaign/1085030/WhatsApp_Image_2026-12-18_at_11.34.34_AM_ccjqoh_1797586752.webp",
-      "amount_raised_inr": 25213.0,
+      "amount_raised_inr": 25512.0,
       "amount_goal_inr": 3000000.0,
       "deadline_iso": "2027-01-17",
-      "days_left": 20,
+      "days_left": 19,
       "campaign_url": "https://milaap.org/fundraisers/support-pradeep-musunuru",
       "verified": true,
       "messages": {},
-      "scraped_at_iso": "2026-12-28T18:30:32.568771+00:00"
+      "scraped_at_iso": "2026-12-29T02:45:21.970155+00:00"
     },
     {
       "id": "givedo-67dbbf7b",
@@ -78,14 +78,14 @@
       "patient_name": null,
       "condition": null,
       "image_url": "https://cfstatic.give.do/58d1e335-c879-44dd-b34c-88623294819d.webp",
-      "amount_raised_inr": 202576471.64,
+      "amount_raised_inr": 202572493.41,
       "amount_goal_inr": 500000000.0,
       "deadline_iso": "2027-01-20",
-      "days_left": 23,
+      "days_left": 22,
       "campaign_url": "https://give.do/fundraisers/help-abandoned-elderly-with-shelter-and-care",
       "verified": true,
       "messages": {},
-      "scraped_at_iso": "2026-12-28T18:30:35.348129+00:00"
+      "scraped_at_iso": "2026-12-29T02:45:24.541311+00:00"
     },
     {
       "id": "milaap-1086242",
@@ -95,14 +95,14 @@
       "patient_name": null,
       "condition": null,
       "image_url": "https://cimages.milaap.org/milaap/image/upload/c_fill,h_198,w_264/v1797933327/production/images/campaign/1086242/medical_1553587798_1797933319.webp",
-      "amount_raised_inr": 10690.0,
+      "amount_raised_inr": 10735.0,
       "amount_goal_inr": 4000000.0,
       "deadline_iso": "2027-01-21",
-      "days_left": 24,
+      "days_left": 23,
       "campaign_url": "https://milaap.org/fundraisers/support-child-of-sushmitha-s",
       "verified": true,
       "messages": {},
-      "scraped_at_iso": "2026-12-28T18:30:32.568861+00:00"
+      "scraped_at_iso": "2026-12-29T02:45:21.970384+00:00"
     },
     {
       "id": "milaap-1086154",
@@ -115,11 +115,11 @@
       "amount_raised_inr": 4476.0,
       "amount_goal_inr": 1000000.0,
       "deadline_iso": "2027-01-21",
-      "days_left": 24,
+      "days_left": 23,
       "campaign_url": "https://milaap.org/fundraisers/support-roshankumar-ved-prakash-sharma",
       "verified": true,
       "messages": {},
-      "scraped_at_iso": "2026-12-28T18:30:32.568945+00:00"
+      "scraped_at_iso": "2026-12-29T02:45:21.970528+00:00"
     },
     {
       "id": "milaap-1086647",
@@ -129,14 +129,14 @@
       "patient_name": null,
       "condition": null,
       "image_url": "https://cimages.milaap.org/milaap/image/upload/e_blur_faces:1100/c_fill,h_198,w_264/v1798046377/production/images/campaign/1086647/WhatsApp_Image_2026-12-16_at_9.42.07_AM_oat4jb_1798046378.webp",
-      "amount_raised_inr": 6902.0,
+      "amount_raised_inr": 7016.0,
       "amount_goal_inr": 8500000.0,
       "deadline_iso": "2027-01-22",
-      "days_left": 25,
+      "days_left": 24,
       "campaign_url": "https://milaap.org/fundraisers/support-child-of-padmaja-kasireddi",
       "verified": true,
       "messages": {},
-      "scraped_at_iso": "2026-12-28T18:30:32.568892+00:00"
+      "scraped_at_iso": "2026-12-29T02:45:21.970437+00:00"
     },
     {
       "id": "milaap-1086711",
@@ -146,14 +146,14 @@
       "patient_name": null,
       "condition": null,
       "image_url": "https://cimages.milaap.org/milaap/image/upload/c_fill,h_198,w_264/v1798079093/production/images/campaign/1086711/medical_1553587798_1798079086.webp",
-      "amount_raised_inr": 4000.0,
+      "amount_raised_inr": 4012.0,
       "amount_goal_inr": 2100000.0,
       "deadline_iso": "2027-01-23",
-      "days_left": 26,
+      "days_left": 25,
       "campaign_url": "https://milaap.org/fundraisers/support-sanjeet-kumar-25",
       "verified": true,
       "messages": {},
-      "scraped_at_iso": "2026-12-28T18:30:32.568966+00:00"
+      "scraped_at_iso": "2026-12-29T02:45:21.970566+00:00"
     },
     {
       "id": "milaap-1086722",
@@ -163,14 +163,14 @@
       "patient_name": null,
       "condition": null,
       "image_url": "https://cimages.milaap.org/milaap/image/upload/c_fill,h_198,w_264/v1798084553/production/images/campaign/1086722/temp_file_20261224_092531_n8kmqw_1798084554.webp",
-      "amount_raised_inr": 3864.0,
+      "amount_raised_inr": 3922.0,
       "amount_goal_inr": 1000000.0,
       "deadline_iso": "2027-01-23",
-      "days_left": 26,
+      "days_left": 25,
       "campaign_url": "https://milaap.org/fundraisers/support-prakash-r-1",
       "verified": true,
       "messages": {},
-      "scraped_at_iso": "2026-12-28T18:30:32.568993+00:00"
+      "scraped_at_iso": "2026-12-29T02:45:21.970605+00:00"
     },
     {
       "id": "givedo-68396073",
@@ -180,14 +180,31 @@
       "patient_name": null,
       "condition": null,
       "image_url": "https://cfstatic.give.do/a2e3adb9-4809-4ac8-a0bc-6c1c25edeff9.webp",
-      "amount_raised_inr": 111536531.65,
+      "amount_raised_inr": 111525090.31,
       "amount_goal_inr": 100000000.0,
       "deadline_iso": "2027-02-28",
-      "days_left": 62,
+      "days_left": 61,
       "campaign_url": "https://give.do/fundraisers/help-disabled-children-with-shelter-and-care",
       "verified": true,
       "messages": {},
-      "scraped_at_iso": "2026-12-28T18:30:35.348085+00:00"
+      "scraped_at_iso": "2026-12-29T02:45:24.541267+00:00"
+    },
+    {
+      "id": "givedo-68b5a344",
+      "source": "givedo",
+      "title": "Feed the Hungry and Restore Hope",
+      "description": "India ranked 105th of 127 countries in the Global Hunger Index 2024.The Government of India is actively working to fight hunger, and has questioned external reports like the GHI. But for many vulnerable people, empty stomachs remain a daily reality that can’t be overlooked. Whether it’s a school-going child, a child in a slum or a destitute elder, everyone deserves a meal.What hunger feels likeFor the elderly and destitute: Already weak and in pain, many endure abandonment and hunger together. Hunger takes away their dignity and any hope of a decent life.For children in slums and schools: An empty stomach makes it hard to learn and focus, stunting growth and futures. Children suffer the quiet humiliation of falling behind their peers.How our NGO partners help Our NGO partners work on the front lines to deliver more than meals. They bring dignity in a time of need, hope in a moment of despair, and strength for a better tomorrow.Your donation will help:Provide daily nutritious meals to vulnerable communitiesKeep children in school with full stomachs and focused mindsBring dignity and care to forgotten eldersMeet Anand Anand’s parents work hard, but putting food on the table is a daily struggle. He used to sit through class distracted by hunger. Then our NGO partner Prasanna Trust, supported by donors like you, launched a daily breakfast programme. Today, Anand and thousands of children like him start their day nourished, confident and ready to learn.Hunger doesn’t discriminate, and neither should our compassion. Donate today so no child, elder or family goes to bed hungry.",
+      "patient_name": null,
+      "condition": null,
+      "image_url": "https://cfstatic.give.do/b81bea6f-24d2-42fc-aa7d-2a464c910737.webp",
+      "amount_raised_inr": 3758851.0,
+      "amount_goal_inr": 20000000.0,
+      "deadline_iso": "2027-12-31",
+      "days_left": 367,
+      "campaign_url": "https://give.do/fundraisers/feed-the-hungry-and-restore-hope",
+      "verified": true,
+      "messages": {},
+      "scraped_at_iso": "2026-12-29T02:45:24.541438+00:00"
     },
     {
       "id": "givedo-6b2b874d",
@@ -200,11 +217,11 @@
       "amount_raised_inr": 96720.0,
       "amount_goal_inr": 4000000.0,
       "deadline_iso": "2030-10-01",
-      "days_left": 1373,
+      "days_left": 1372,
       "campaign_url": "https://give.do/fundraisers/bring-joy-to-children-this-christmas-and-new-year",
       "verified": true,
       "messages": {},
-      "scraped_at_iso": "2026-12-28T18:30:35.348206+00:00"
+      "scraped_at_iso": "2026-12-29T02:45:24.541408+00:00"
     },
     {
       "id": "givedo-6b1f9bb3",
@@ -217,11 +234,11 @@
       "amount_raised_inr": 654188.0,
       "amount_goal_inr": 20000000.0,
       "deadline_iso": "2030-11-01",
-      "days_left": 1404,
+      "days_left": 1403,
       "campaign_url": "https://give.do/fundraisers/this-winter-help-protect-abandoned-elderly",
       "verified": true,
       "messages": {},
-      "scraped_at_iso": "2026-12-28T18:30:35.348160+00:00"
+      "scraped_at_iso": "2026-12-29T02:45:24.541362+00:00"
     },
     {
       "id": "givedo-688c4cc5",
@@ -231,31 +248,14 @@
       "patient_name": null,
       "condition": null,
       "image_url": "https://cfstatic.give.do/4bc9b10a-7428-494e-9c42-70d43fb3395d.webp",
-      "amount_raised_inr": 10463074.0,
+      "amount_raised_inr": 10462574.0,
       "amount_goal_inr": 41000000.0,
       "deadline_iso": "2030-12-31",
-      "days_left": 1464,
+      "days_left": 1463,
       "campaign_url": "https://give.do/fundraisers/help-save-young-girls-from-trafficking",
       "verified": true,
       "messages": {},
-      "scraped_at_iso": "2026-12-28T18:30:35.348192+00:00"
-    },
-    {
-      "id": "givedo-6a324f52",
-      "source": "givedo",
-      "title": "Save orphaned and abandoned children",
-      "description": "I am fundraising for a cause close to my heart, to bring a lasting change in the lives of the underprivileged. To help me create more impact and touch more lives, I need your support and contribution. Please back my fundraiser so that together we can build a better India for all of us. Pledge your support, donate now!",
-      "patient_name": null,
-      "condition": null,
-      "image_url": "https://cfstatic.give.do/187af56f-6d0b-42fc-a10d-4e723246d8ce.webp",
-      "amount_raised_inr": 652198.0,
-      "amount_goal_inr": 15000000.0,
-      "deadline_iso": "2032-08-31",
-      "days_left": 2073,
-      "campaign_url": "https://give.do/fundraisers/save-orphaned-and-abandoned-children",
-      "verified": true,
-      "messages": {},
-      "scraped_at_iso": "2026-12-28T18:30:35.348218+00:00"
+      "scraped_at_iso": "2026-12-29T02:45:24.541393+00:00"
     }
   ]
 }
