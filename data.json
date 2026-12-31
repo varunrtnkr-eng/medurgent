@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T23:18:59.480671+00:00",
+  "generated_at": "2026-12-31T00:52:12.906837+00:00",
   "sources": {
     "ketto": 0,
     "milaap": 9,
@@ -30,11 +30,11 @@
       "amount_raised_inr": 106405.0,
       "amount_goal_inr": 12000000.0,
       "deadline_iso": "2026-12-31",
-      "days_left": 1,
+      "days_left": 0,
       "campaign_url": "https://milaap.org/fundraisers/support-anjana-sharma-2",
       "verified": true,
       "messages": {},
-      "scraped_at_iso": "2026-12-30T23:18:55.119207+00:00"
+      "scraped_at_iso": "2026-12-31T00:52:09.750200+00:00"
     },
     {
       "id": "milaap-1060179",
@@ -47,11 +47,11 @@
       "amount_raised_inr": 18661.0,
       "amount_goal_inr": 3900000.0,
       "deadline_iso": "2026-12-31",
-      "days_left": 1,
+      "days_left": 0,
       "campaign_url": "https://milaap.org/fundraisers/support-child-of-dipankar-sarkar-1",
       "verified": true,
       "messages": {},
-      "scraped_at_iso": "2026-12-30T23:18:55.119320+00:00"
+      "scraped_at_iso": "2026-12-31T00:52:09.750381+00:00"
     },
     {
       "id": "milaap-1085030",
@@ -64,11 +64,11 @@
       "amount_raised_inr": 27498.0,
       "amount_goal_inr": 3000000.0,
       "deadline_iso": "2027-01-17",
-      "days_left": 18,
+      "days_left": 17,
       "campaign_url": "https://milaap.org/fundraisers/support-pradeep-musunuru",
       "verified": true,
       "messages": {},
-      "scraped_at_iso": "2026-12-30T23:18:55.119150+00:00"
+      "scraped_at_iso": "2026-12-31T00:52:09.750127+00:00"
     },
     {
       "id": "givedo-67dbbf7b",
@@ -81,11 +81,11 @@
       "amount_raised_inr": 202731428.85,
       "amount_goal_inr": 500000000.0,
       "deadline_iso": "2027-01-20",
-      "days_left": 21,
+      "days_left": 20,
       "campaign_url": "https://give.do/fundraisers/help-abandoned-elderly-with-shelter-and-care",
       "verified": true,
       "messages": {},
-      "scraped_at_iso": "2026-12-30T23:18:58.215977+00:00"
+      "scraped_at_iso": "2026-12-31T00:52:12.219609+00:00"
     },
     {
       "id": "milaap-1086242",
@@ -98,11 +98,11 @@
       "amount_raised_inr": 11436.0,
       "amount_goal_inr": 4000000.0,
       "deadline_iso": "2027-01-21",
-      "days_left": 22,
+      "days_left": 21,
       "campaign_url": "https://milaap.org/fundraisers/support-child-of-sushmitha-s",
       "verified": true,
       "messages": {},
-      "scraped_at_iso": "2026-12-30T23:18:55.119267+00:00"
+      "scraped_at_iso": "2026-12-31T00:52:09.750297+00:00"
     },
     {
       "id": "milaap-1086647",
@@ -112,14 +112,14 @@
       "patient_name": null,
       "condition": null,
       "image_url": "https://cimages.milaap.org/milaap/image/upload/e_blur_faces:1100/c_fill,h_198,w_264/v1798046377/production/images/campaign/1086647/WhatsApp_Image_2026-12-16_at_9.42.07_AM_oat4jb_1798046378.webp",
-      "amount_raised_inr": 7759.0,
+      "amount_raised_inr": 7762.0,
       "amount_goal_inr": 8500000.0,
       "deadline_iso": "2027-01-22",
-      "days_left": 23,
+      "days_left": 22,
       "campaign_url": "https://milaap.org/fundraisers/support-child-of-padmaja-kasireddi",
       "verified": true,
       "messages": {},
-      "scraped_at_iso": "2026-12-30T23:18:55.119233+00:00"
+      "scraped_at_iso": "2026-12-31T00:52:09.750235+00:00"
     },
     {
       "id": "milaap-1086711",
@@ -132,11 +132,11 @@
       "amount_raised_inr": 4019.0,
       "amount_goal_inr": 2100000.0,
       "deadline_iso": "2027-01-23",
-      "days_left": 24,
+      "days_left": 23,
       "campaign_url": "https://milaap.org/fundraisers/support-sanjeet-kumar-25",
       "verified": true,
       "messages": {},
-      "scraped_at_iso": "2026-12-30T23:18:55.119300+00:00"
+      "scraped_at_iso": "2026-12-31T00:52:09.750350+00:00"
     },
     {
       "id": "milaap-1086722",
@@ -146,14 +146,14 @@
       "patient_name": null,
       "condition": null,
       "image_url": "https://cimages.milaap.org/milaap/image/upload/c_fill,h_198,w_264/v1798084553/production/images/campaign/1086722/temp_file_20261224_092531_n8kmqw_1798084554.webp",
-      "amount_raised_inr": 5027.0,
+      "amount_raised_inr": 5039.0,
       "amount_goal_inr": 1000000.0,
       "deadline_iso": "2027-01-23",
-      "days_left": 24,
+      "days_left": 23,
       "campaign_url": "https://milaap.org/fundraisers/support-prakash-r-1",
       "verified": true,
       "messages": {},
-      "scraped_at_iso": "2026-12-30T23:18:55.119286+00:00"
+      "scraped_at_iso": "2026-12-31T00:52:09.750328+00:00"
     },
     {
       "id": "givedo-68396073",
@@ -166,11 +166,11 @@
       "amount_raised_inr": 111600448.81,
       "amount_goal_inr": 100000000.0,
       "deadline_iso": "2027-02-28",
-      "days_left": 60,
+      "days_left": 59,
       "campaign_url": "https://give.do/fundraisers/help-disabled-children-with-shelter-and-care",
       "verified": true,
       "messages": {},
-      "scraped_at_iso": "2026-12-30T23:18:58.215952+00:00"
+      "scraped_at_iso": "2026-12-31T00:52:12.219572+00:00"
     },
     {
       "id": "givedo-6b2b874d",
@@ -183,11 +183,11 @@
       "amount_raised_inr": 134255.0,
       "amount_goal_inr": 4000000.0,
       "deadline_iso": "2030-10-01",
-      "days_left": 1371,
+      "days_left": 1370,
       "campaign_url": "https://give.do/fundraisers/bring-joy-to-children-this-christmas-and-new-year",
       "verified": true,
       "messages": {},
-      "scraped_at_iso": "2026-12-30T23:18:58.216017+00:00"
+      "scraped_at_iso": "2026-12-31T00:52:12.219688+00:00"
     },
     {
       "id": "givedo-6b1f9bb3",
@@ -200,11 +200,11 @@
       "amount_raised_inr": 678688.0,
       "amount_goal_inr": 20000000.0,
       "deadline_iso": "2030-11-01",
-      "days_left": 1402,
+      "days_left": 1401,
       "campaign_url": "https://give.do/fundraisers/this-winter-help-protect-abandoned-elderly",
       "verified": true,
       "messages": {},
-      "scraped_at_iso": "2026-12-30T23:18:58.215995+00:00"
+      "scraped_at_iso": "2026-12-31T00:52:12.219633+00:00"
     },
     {
       "id": "givedo-688c4cc5",
@@ -217,11 +217,11 @@
       "amount_raised_inr": 10466074.0,
       "amount_goal_inr": 41000000.0,
       "deadline_iso": "2030-12-31",
-      "days_left": 1462,
+      "days_left": 1461,
       "campaign_url": "https://give.do/fundraisers/help-save-young-girls-from-trafficking",
       "verified": true,
       "messages": {},
-      "scraped_at_iso": "2026-12-30T23:18:58.216010+00:00"
+      "scraped_at_iso": "2026-12-31T00:52:12.219671+00:00"
     },
     {
       "id": "givedo-6a324f52",
@@ -234,11 +234,11 @@
       "amount_raised_inr": 682788.0,
       "amount_goal_inr": 15000000.0,
       "deadline_iso": "2032-08-31",
-      "days_left": 2071,
+      "days_left": 2070,
       "campaign_url": "https://give.do/fundraisers/save-orphaned-and-abandoned-children",
       "verified": true,
       "messages": {},
-      "scraped_at_iso": "2026-12-30T23:18:58.216022+00:00"
+      "scraped_at_iso": "2026-12-31T00:52:12.219698+00:00"
     }
   ]
 }
